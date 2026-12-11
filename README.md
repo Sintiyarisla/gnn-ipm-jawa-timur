@@ -162,3 +162,10 @@ Beberapa keterbatasan dalam proyek ini meliputi:
 ## Penutup
 
 Proyek ini menunjukkan potensi Graph Neural Network dalam memanfaatkan hubungan geografis untuk memprediksi IPM antarwilayah. Hasil eksperimen memperlihatkan bahwa informasi ketetanggaan dapat meningkatkan kinerja prediksi dibandingkan pendekatan tanpa struktur graf, meskipun kemampuan model dalam merepresentasikan karakteristik wilayah kota masih perlu ditingkatkan.
+
+
+## Anggota Kelompok 
+Nazula Sinta Wati (23031554105)
+Monika Intan Puspitasari (23031554189)
+Sintiya Risla Miftaqul Nikmah (23031554204)
+Dimas Fatkhul Rahman (23031554211)
